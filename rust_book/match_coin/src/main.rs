@@ -4,7 +4,7 @@ enum Coin {
     Dime,
     Quarter,
 }
-fn value( coin : Coin ) => u8 {
+fn value( coin : Coin ) -> u8 {
     match coin {
         Coin::Penny => 1,
         Coin::Nickel => 5,
